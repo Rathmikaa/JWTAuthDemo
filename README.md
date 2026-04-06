@@ -1,0 +1,2 @@
+JWT Authentication
+This project demonstrates how to implement JWT (JSON Web Token) authentication in a web application. JWT is a compact, URL-safe means of representing claims to be transferred between two parties. It is commonly used for authentication and authorization purposes.

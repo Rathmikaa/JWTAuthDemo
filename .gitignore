@@ -1,0 +1,35 @@
+## Build folders
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Logs
+*.log
+
+## Temp files
+*.tmp
+*.cache
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Local settings
+appsettings.Development.json
+
+## IDE / Editors
+.idea/
+.vscode/
+
+## Entity Framework local database files (optional)
+*.mdf
+*.ldf
+
+## Publish output
+publish/
